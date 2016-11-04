@@ -3,14 +3,44 @@ This is a simple app which will allow user register, login and display all the u
 
 Let's see few of the screen shorts of my app:
 
+Login page:
+
 ![login](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/login.png)
 
-![register](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/register.png)
+![validation](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/Login_credentials.png)
 
-![withValues](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/with_credentials.png)
+Register page:
 
-![userInfo](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/before_deleted.png)
+![register](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/userRegister.png)
 
-![value_Delete](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/keytobe_deleted.png)
+Register user is logging in.
 
-![deleted](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/after_deleting.png)
+![](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/regUser_login.png)
+
+Welcoming registered user.
+
+![welcome](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/pageAfter_register.png)
+
+Showing registered user.
+
+![regUser](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/showingReg_user.png)
+
+Home page:
+
+![userInfo](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/home_page.png)
+
+User to be deleted.
+
+![value_Delete](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/userToBe_deleted.png)
+
+After deleted.
+
+![deleted](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/afterDelete.png)
+
+User to be updated.
+
+![update](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/userToBe_updated.png)
+
+After update.
+
+![updated](https://github.com/palepnaren/Ase_lab10/blob/master/Documentation/afterUpdate.png)
